@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+web-build/
+*.tsbuildinfo
+
+# Environment variables (penting! jangan commit)
+.env
+.env.*
+!.env.example
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Uploaded files (gambar lesen)
+uploads/
+storage/
+
+# Service account / private credential JSON (penting! jangan commit)
+service-account*.json
+google-credentials*.json
+firebase-admin*.json
+credentials*.json
+
+# Render / Deployment
+.render/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+.expo-web/
+.expo-*.json
+
+# Native generated folders, kalau guna Expo managed
+android/
+ios/
+
+# Mobile signing / private keys
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision

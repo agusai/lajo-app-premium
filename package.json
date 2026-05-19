@@ -1,0 +1,24 @@
+{
+  "private": true,
+  "workspaces": [
+    "lajo-backend",
+    "lajo-mobile"
+  ],
+  "dependencies": {
+    "react": "19.1.0",
+    "react-native": "0.81.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^25.9.0",
+    "@types/react": "~19.1.10",
+    "tsx": "^4.22.2",
+    "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "react": "19.1.0",
+    "react-native": "0.81.5"
+  }
+}
